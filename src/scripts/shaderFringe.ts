@@ -54,17 +54,25 @@ function compile(gl: WebGL2RenderingContext, type: number, src: string) {
 export function enhance(section: HTMLElement, layer: HTMLElement): boolean {
   if (!supported) return false;
   const canvas = document.createElement("canvas") as HTMLCanvasElement & Record<string, any>;
-  canvas.className = "absolute inset-0 w-full h-full";
+  canvas.className = "absolute inset-0 z-[2] w-full h-full";
   canvas.setAttribute("content", "drawable");
   canvas.setAttribute("layoutsubtree", "");
   const gl = canvas.getContext("webgl2", { premultipliedAlpha: true }) as WebGL2RenderingContext & Record<string, any>;
   if (!gl) return false;
 
-  for (const el of layer.querySelectorAll("[data-fringe]")) el.className = el.getAttribute("data-fringe")!;
+  const fringed = Array.from(layer.querySelectorAll<HTMLElement>("[data-fringe]")).map((el) => [el, el.className] as const);
+  for (const [el] of fringed) el.className = el.getAttribute("data-fringe")!;
   layer.classList.remove("absolute", "inset-0");
   layer.setAttribute("drawable", "");
   section.appendChild(canvas);
   canvas.appendChild(layer);
+  canvas.addEventListener("webglcontextlost", () => {
+    layer.removeAttribute("drawable");
+    layer.classList.add("absolute", "inset-0");
+    for (const [el, cls] of fringed) el.className = cls;
+    section.appendChild(layer);
+    canvas.remove();
+  }, { once: true });
 
   const program = gl.createProgram()!;
   gl.attachShader(program, compile(gl, gl.VERTEX_SHADER, VERT));

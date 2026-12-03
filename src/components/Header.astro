@@ -10,16 +10,16 @@ const nav = [
 
 <header class="flex items-center justify-between gap-4 px-5 md:px-12 h-[52px] md:h-[76px]">
   <div class="flex items-center gap-4 md:gap-6">
-    <a href="/#home" class="font-plex font-semibold text-sm tracking-[2px] text-encore-fg">CACHO.DEV</a>
+    <a href="/#home" class="font-plex font-semibold text-sm tracking-[2px] text-encore-fg hover:text-encore-accent cursor-pointer transition-colors">CACHO.DEV</a>
   </div>
   <nav class="hidden md:flex items-center gap-9">
     {
       nav.map(([label, href]) => (
-        <a href={href} class="font-plex text-xs tracking-[2px] text-encore-dim hover:text-encore-fg transition-colors">
+        <a href={href} class="font-plex text-xs tracking-[2px] text-encore-dim hover:text-encore-accent cursor-pointer transition-colors">
           {label}
         </a>
       ))
     }
   </nav>
-  <a href="/#contact" class="md:hidden font-plex text-xs tracking-[2px] text-encore-accent">CONTACT</a>
+  <a href="/#contact" class="md:hidden font-plex text-xs tracking-[2px] text-encore-accent cursor-pointer">CONTACT</a>
 </header>

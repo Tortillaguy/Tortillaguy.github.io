@@ -221,8 +221,8 @@ const caseStudies: CaseStudy[] = [
     role: "SENIOR UNITY DEVELOPER",
     timeline: "MARCH 2020 — AUGUST 2020",
     stack: ["UNITY", "PYTHON", "MOBILE"],
-    heroImage: "genies.jpg",
-    heroCaption: "GENIES AVATAR EDITOR",
+    heroImage: "genies-hero.webp",
+    heroCaption: "GENIES AVATARS — IMAGE: GENIES",
     outcomes: [
       "Built Python microservices for the 3D asset pipeline, cutting artist integration time from weeks to under 30 minutes",
       "Enabled in-app DLC with Unity Asset Bundles",
@@ -239,7 +239,7 @@ const caseStudies: CaseStudy[] = [
     role: "LEAD SOFTWARE ENGINEER",
     timeline: "2019",
     stack: ["UNITY", "AR", "REACT NATIVE"],
-    heroImage: "portalsxr-stage-ar.png",
+    heroImage: "coachella-band.webp",
     heroCaption: "PORTALSXR — AR LAYERS FOR LIVE EVENTS (STUDIO RENDER)",
     outcomes: [
       "Led a cross-functional team of 6 shipping 6 mobile AR applications to the app store for high-traffic live events",
@@ -258,8 +258,8 @@ const caseStudies: CaseStudy[] = [
     role: "VR ENGINEER",
     timeline: "FEBRUARY 2018 — FEBRUARY 2019",
     stack: ["UNITY", "C#", "MAGIC LEAP"],
-    heroImage: "spotify-magic-leap.jpg",
-    heroCaption: "SPOTIFY ON MAGIC LEAP — LAUNCH KEY ART, NOVEMBER 2019",
+    heroImage: "magicleap-band.webp",
+    heroCaption: "MAGIC LEAP ONE LIGHTWEAR — IMAGE: MAGIC LEAP",
     outcomes: [
       "Built the Unity app and all of its UI for Spotify on Magic Leap, extending the Lumin SDK in C++ to stream Spotify audio",
       "Created custom shaders and music visualizations for the in-room interface",
