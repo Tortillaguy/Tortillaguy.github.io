@@ -36,10 +36,14 @@ in vec2 aPos;
 out vec2 vUv;
 void main() { vUv = aPos * 0.5 + 0.5; gl_Position = vec4(aPos, 0.0, 1.0); }`;
 
+// HTML-in-canvas is experimental and its surface has changed between Chrome builds, so check every
+// call this file makes, not just one.
 export const supported =
   "drawElementImage" in CanvasRenderingContext2D.prototype &&
   typeof WebGL2RenderingContext !== "undefined" &&
-  "texElementSubImage2D" in WebGL2RenderingContext.prototype;
+  "texElementSubImage2D" in WebGL2RenderingContext.prototype &&
+  ["requestPaint", "getElementImageDefaultSize", "updateElementGeometry"].every((m) => m in HTMLCanvasElement.prototype) &&
+  "onpaint" in HTMLCanvasElement.prototype;
 
 function compile(gl: WebGL2RenderingContext, type: number, src: string) {
   const s = gl.createShader(type)!;
@@ -66,13 +70,26 @@ export function enhance(section: HTMLElement, layer: HTMLElement): boolean {
   layer.setAttribute("drawable", "");
   section.appendChild(canvas);
   canvas.appendChild(layer);
-  canvas.addEventListener("webglcontextlost", () => {
+
+  // Once `layer` is inside the canvas only the canvas shows it, so any failure to draw it would leave
+  // the hero blank. Put the plain DOM text back on context loss, on any error, and when the first
+  // real frame hasn't been drawn (or came out empty) within 1.5 s.
+  let active = true;
+  let drawn = false;
+  const revert = (why: string) => {
+    if (!active) return;
+    active = false;
+    canvas.onpaint = null;
     layer.removeAttribute("drawable");
     layer.classList.add("absolute", "inset-0");
     for (const [el, cls] of fringed) el.className = cls;
     section.appendChild(layer);
     canvas.remove();
-  }, { once: true });
+    console.warn(`[shaderFringe] falling back to plain text: ${why}`);
+  };
+  canvas.addEventListener("webglcontextlost", () => revert("WebGL context lost"), { once: true });
+  setTimeout(() => { if (!drawn) revert("no frame drawn within 1.5s"); }, 1500);
+  try {
 
   const program = gl.createProgram()!;
   gl.attachShader(program, compile(gl, gl.VERTEX_SHADER, VERT));
@@ -99,6 +116,7 @@ export function enhance(section: HTMLElement, layer: HTMLElement): boolean {
   const uRes = u("uRes"), uPointer = u("uPointer"), uBase = u("uBase");
   const uBoost = u("uBoost"), uTime = u("uTime"), uGlitch = u("uGlitch"), uMax = u("uMax");
   gl.uniform1i(u("uTex"), 0);
+  let uploaded = false;
 
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
   const pointer = { x: -10, y: -10 };
@@ -117,16 +135,19 @@ export function enhance(section: HTMLElement, layer: HTMLElement): boolean {
   section.addEventListener("pointerleave", () => { pointer.x = pointer.y = -10; });
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting;
-    if (visible) canvas.requestPaint();
+    if (visible && active) canvas.requestPaint();
   }).observe(section);
   new ResizeObserver(([entry]) => {
+    if (!active) return;
     canvas.width = entry.devicePixelContentBoxSize[0].inlineSize;
     canvas.height = entry.devicePixelContentBoxSize[0].blockSize;
     canvas.requestPaint();
   }).observe(canvas, { box: "device-pixel-content-box" });
 
   canvas.onpaint = (event: Event & { changedElements?: Element[] }) => {
+    try {
     if (Array.from(event.changedElements ?? []).includes(layer)) {
+      uploaded = true;
       const { width, height } = canvas.getElementImageDefaultSize(layer);
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, width, height, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
       gl.texElementSubImage2D(gl.TEXTURE_2D, 0, 0, 0, layer);
@@ -151,8 +172,26 @@ export function enhance(section: HTMLElement, layer: HTMLElement): boolean {
     gl.uniform1f(uMax, 6 * dpr);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
 
+    // Verify the first frame that has the text in it once: a build that "supports" the API but
+    // uploads an empty texture would otherwise draw a transparent canvas forever.
+    if (uploaded && !drawn) {
+      const px = new Uint8Array(canvas.width * canvas.height * 4);
+      gl.readPixels(0, 0, canvas.width, canvas.height, gl.RGBA, gl.UNSIGNED_BYTE, px);
+      let ink = false;
+      for (let i = 3; i < px.length; i += 4 * 61) if (px[i] > 0) { ink = true; break; }
+      if (!ink) return revert("first frame was empty");
+      drawn = true;
+    }
+
     if (visible && !reduced.matches) canvas.requestPaint();
+    } catch (err) {
+      revert(String(err));
+    }
   };
   canvas.requestPaint();
+  } catch (err) {
+    revert(String(err));
+    return false;
+  }
   return true;
 }
