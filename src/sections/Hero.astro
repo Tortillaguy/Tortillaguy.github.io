@@ -5,7 +5,7 @@ import heroImage from "../assets/hero.jpg";
 
 <section
   id="home"
-  class="relative flex flex-col justify-between h-[calc(100svh-52px)] md:h-[calc(100svh-76px)] min-h-[600px] max-h-[1100px] overflow-hidden"
+  class="relative isolate flex flex-col justify-between h-[calc(100svh-52px)] md:h-[calc(100svh-76px)] min-h-[600px] max-h-[1100px] overflow-hidden"
 >
   <Image
     src={heroImage}
@@ -18,7 +18,7 @@ import heroImage from "../assets/hero.jpg";
   />
   <video
     id="hero-reel"
-    class="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-700"
+    class="absolute inset-0 z-0 w-full h-full object-cover opacity-0 transition-opacity duration-700"
     autoplay
     muted
     loop
@@ -57,12 +57,12 @@ import heroImage from "../assets/hero.jpg";
     }
   </script>
   <div
-    class="absolute inset-0"
+    class="absolute inset-0 z-[1]"
     style="background: linear-gradient(180deg, rgba(10,10,10,0) 35%, rgba(10,10,10,0.8) 80%, #0A0A0A 100%);"
   >
   </div>
 
-  <div id="hero-type" class="absolute inset-0 w-full h-full flex flex-col justify-between">
+  <div id="hero-type" class="absolute inset-0 z-[2] w-full h-full flex flex-col justify-between">
     <div class="h-11 md:h-16"></div>
 
     <div class="px-5 md:px-12 font-grotesk font-medium leading-[0.95] text-[36px] md:text-[64px]">
