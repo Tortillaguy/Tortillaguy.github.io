@@ -75,7 +75,7 @@ const caseStudies: CaseStudy[] = [
     timeline: "DECEMBER 2025 — APRIL 2026",
     stack: ["MCP", "PYTHON", "LANGCHAIN"],
     heroVideo: "PlHbB8KE9y0",
-    heroCaption: "INTRODUCING ION INTELLIGENCE — FIRST RESONANCE, JUNE 2025 (BEFORE I JOINED)",
+    heroCaption: "INTRODUCING ION INTELLIGENCE",
     outcomes: [
       "Joined as the company's first AI engineer",
       "Built an MCP server over ION's parts, inventory, work orders and supply-chain data, used directly by clients",
@@ -260,7 +260,7 @@ const caseStudies: CaseStudy[] = [
     stack: ["UNITY", "C#", "MAGIC LEAP"],
     heroImage: "magicleap-band.webp",
     heroVideo: "Q89wSw-JUyM",
-    heroCaption: "MAGIC LEAP + SPOTIFY APP DEMO — JUSTIN_TECH, NOVEMBER 2019",
+    heroCaption: "SPOTIFY ON MAGIC LEAP",
     outcomes: [
       "Built the Unity app and all of its UI for Spotify on Magic Leap, extending the Lumin SDK in C++ to stream Spotify audio",
       "Created custom shaders and music visualizations for the in-room interface",
