@@ -36,6 +36,8 @@ const caseStudies: CaseStudy[] = [
     role: "STAFF FULL-STACK ENGINEER (CONTRACT)",
     timeline: "SEPTEMBER 2026 — NOVEMBER 2026",
     stack: ["TANSTACK", "NODE.JS", "GEMINI"],
+    heroVideo: "0biriFuH0Z8",
+    heroCaption: "OTHELIA AT TECHCRUNCH DISRUPT 2025",
     outcomes: [
       "Took over the existing video ingestion pipeline with little onboarding, removed its redundant stages, and made it faster and more accurate for the October 2026 GA launch",
       "Built the TanStack server and web app, plus worker-processed jobs that turn footage into Gemini Vision frame descriptions for retrieval",
@@ -95,6 +97,8 @@ const caseStudies: CaseStudy[] = [
     role: "STAFF SOFTWARE ENGINEER",
     timeline: "DECEMBER 2025 — APRIL 2026",
     stack: ["CLAUDE CODE", "SKILLS", "RULES"],
+    heroVideo: "AJpK3YTTKZ4",
+    heroCaption: "INTRODUCING CLAUDE CODE",
     outcomes: [
       "Built the internal Claude Code setup: skills for PR review, UI review, context management and CLAUDE.md upkeep, plus migration and CI rules",
       "Onboarded 12 engineers team by team, roughly 60% of an engineering org of about 20 (estimate)",
