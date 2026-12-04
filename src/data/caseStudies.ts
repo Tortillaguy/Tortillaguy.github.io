@@ -222,8 +222,8 @@ const caseStudies: CaseStudy[] = [
     timeline: "MARCH 2020 — AUGUST 2020",
     stack: ["UNITY", "PYTHON", "MOBILE"],
     heroImage: "genies-hero.webp",
-    heroVideo: "J1m1Sf2pNCM",
-    heroCaption: "THE GENIES APP ON FOX 11 LOS ANGELES — MARCH 2020",
+    heroVideo: "7ChLkirS0h0",
+    heroCaption: "GENIES AI SMART AVATARS — GENIES, APRIL 2025",
     outcomes: [
       "Built Python microservices for the 3D asset pipeline, cutting artist integration time from weeks to under 30 minutes",
       "Enabled in-app DLC with Unity Asset Bundles",
