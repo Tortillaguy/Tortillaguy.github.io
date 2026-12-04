@@ -240,8 +240,8 @@ const caseStudies: CaseStudy[] = [
     role: "LEAD SOFTWARE ENGINEER",
     timeline: "2019",
     stack: ["UNITY", "AR", "REACT NATIVE"],
-    heroImage: "coachella-band.webp",
-    heroCaption: "PORTALSXR — AR LAYERS FOR LIVE EVENTS (STUDIO RENDER)",
+    heroImage: "coachella-hero.webp",
+    heroCaption: "COACHELLA 2019 — AR SPACE SHUTTLE OVER THE SAHARA TENT (IMAGE VIA BILLBOARD)",
     outcomes: [
       "Led a cross-functional team of 6 shipping 6 mobile AR applications to the app store for high-traffic live events",
       "Built the core 3D graphics and AR interactivity across Unity and C#, with React Native, Java, and Swift on the app side",
