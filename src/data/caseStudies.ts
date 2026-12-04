@@ -222,7 +222,8 @@ const caseStudies: CaseStudy[] = [
     timeline: "MARCH 2020 — AUGUST 2020",
     stack: ["UNITY", "PYTHON", "MOBILE"],
     heroImage: "genies-hero.webp",
-    heroCaption: "GENIES AVATARS — IMAGE: GENIES",
+    heroVideo: "J1m1Sf2pNCM",
+    heroCaption: "THE GENIES APP ON FOX 11 LOS ANGELES — MARCH 2020",
     outcomes: [
       "Built Python microservices for the 3D asset pipeline, cutting artist integration time from weeks to under 30 minutes",
       "Enabled in-app DLC with Unity Asset Bundles",
@@ -259,7 +260,8 @@ const caseStudies: CaseStudy[] = [
     timeline: "FEBRUARY 2018 — FEBRUARY 2019",
     stack: ["UNITY", "C#", "MAGIC LEAP"],
     heroImage: "magicleap-band.webp",
-    heroCaption: "MAGIC LEAP ONE LIGHTWEAR — IMAGE: MAGIC LEAP",
+    heroVideo: "Q89wSw-JUyM",
+    heroCaption: "MAGIC LEAP + SPOTIFY APP DEMO — JUSTIN_TECH, NOVEMBER 2019",
     outcomes: [
       "Built the Unity app and all of its UI for Spotify on Magic Leap, extending the Lumin SDK in C++ to stream Spotify audio",
       "Created custom shaders and music visualizations for the in-room interface",
