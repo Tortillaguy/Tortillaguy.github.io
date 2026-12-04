@@ -164,7 +164,7 @@ Adrian Cacho (also known as "Cacho") is an innovative creative technologist with
 
 2. **Case-Study System**
    - TWO independent registries, deliberately kept separate so art pieces never renumber the engineering crumbs: `src/data/caseStudies.ts` (jobs, `/work/*`, `BlogPost.astro`, `CASE STUDY — NN / NN`) and `src/data/artCaseStudies.ts` (art, `/art/*`, `ArtPost.astro`, `PIECE — NN / NN`). Each layout imports only its own registry, so prev/next never crosses between the two
-   - `src/data/caseStudies.ts` is the ordered registry (reverse-chronological) driving crumb numbers (`CASE STUDY — NN / NN`), prev/next nav, and the ROLE/TIMELINE/STACK spec strip
+   - `src/data/caseStudies.ts` is the ordered registry (reverse-chronological) driving crumb numbers (`CASE STUDY — NN / NN`), prev/next nav, and the ROLE/WHEN/STACK spec strip
    - Markdown bodies are content-only; the layout renders title, metadata, KEY OUTCOMES panel, and CTA band
    - Prose styling via `#case-study` in `global.css`: CSS-counter numbered H2s, mono-caps H3s, left-ruled lists
 
