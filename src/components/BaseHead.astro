@@ -1,4 +1,5 @@
 ---
+import { Font } from "astro:assets";
 import "../styles/global.css";
 import Scripts from "./Scripts.astro";
 
@@ -17,9 +18,11 @@ const { title, description, image = "/placeholder-social.jpg" } = Astro.props;
 <link rel="icon" type="image/x-icon" href="/favicon.ico?v=1.1" />
 <meta name="generator" content={Astro.generator} />
 
-<!-- Preconnect to external font resources -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<Font cssVariable="--font-anton" preload />
+<Font cssVariable="--font-space-grotesk" />
+<Font cssVariable="--font-space-mono" />
+<Font cssVariable="--font-plex-mono" />
+<Font cssVariable="--font-inter" />
 
 <!-- Primary Meta Tags -->
 <title>{title}</title>

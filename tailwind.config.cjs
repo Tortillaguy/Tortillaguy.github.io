@@ -17,11 +17,11 @@ module.exports = {
       },
     },
     fontFamily: {
-      display: ["Anton", "sans-serif"],
-      grotesk: ['"Space Grotesk"', "sans-serif"],
-      smono: ['"Space Mono"', "monospace"],
-      plex: ['"IBM Plex Mono"', "monospace"],
-      inter: ["Inter", "sans-serif"],
+      display: ["var(--font-anton)"],
+      grotesk: ["var(--font-space-grotesk)"],
+      smono: ["var(--font-space-mono)"],
+      plex: ["var(--font-plex-mono)"],
+      inter: ["var(--font-inter)"],
     },
   },
 };
