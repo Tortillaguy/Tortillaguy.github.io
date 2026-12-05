@@ -9,11 +9,8 @@ const images = import.meta.glob<{ default: ImageMetadata }>(
 );
 const img = (filename: string) => images[`../assets/${filename}`]?.default;
 
-// Pick by slug, not by display name: names are copy and do change (two pieces are
-// both called "Oblivion"), and a renamed piece would silently vanish from the
-// mosaic here because the missing entry gets dropped by .filter(Boolean) below.
+// By slug, not name: names are copy and two pieces are both called "Oblivion".
 const pick = (slug: string) => art.find((p) => p.link === `/art/${slug}`);
-// Desktop mosaic rows: [wide, narrow], [narrow, wide], [half, half]
 const rows = [
   { pieces: [pick("letting-go"), pick("pyro-demo")], cols: "md:grid-cols-[2fr_1fr]", sizes: ["(min-width: 768px) 66vw, 100vw", "(min-width: 768px) 33vw, 100vw"] },
   { pieces: [pick("hardstyle-visuals"), pick("oblivion-v2")], cols: "md:grid-cols-[1fr_2fr]", sizes: ["(min-width: 768px) 33vw, 100vw", "(min-width: 768px) 66vw, 100vw"] },
