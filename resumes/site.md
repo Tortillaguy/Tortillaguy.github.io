@@ -32,6 +32,7 @@ Senior Full Stack Engineer with 8+ years building production applications servin
 - Built the agentic video editor UI for Rodeo, TwelveLabs' first application-layer product, using React, Next.js, Tailwind, and Storybook
 - Built backend agent tools and GraphQL integrations for server-side video export with FFmpeg
 - Built evaluation systems for the video editor and the Rodeo chatbot to measure agent quality across releases
+- Wrote the technical designs for Rodeo's editor architecture, agent tool interface, and export pipeline, plus the Figma specs and coding standards four engineers built from
 
 ### First Resonance | Los Angeles, CA
 
@@ -40,7 +41,9 @@ Senior Full Stack Engineer with 8+ years building production applications servin
 - Joined as the company's first AI engineer and set up its AI engineering practice
 - Built an MCP server exposing manufacturing and supply-chain operations, used to help identify production bottlenecks
 - Built internal Claude Code infrastructure (skills, rules, automated tooling) that engineers across the company used for AI-assisted work
+- Onboarded 12 engineers, about 60% of engineering, onto those Claude Code workflows; pull-request volume rose about tenfold after the rollout
 - Built an LLM agent (Python, LangChain) for the company website, running on the same custom MCP server
+- Designed the agent's security model: a guardian LLM that screens input for prompt injection, the caller's JWT passed to every tool call, and PostgreSQL row-level security
 
 ### Napster Corporation | Remote (Los Angeles)
 
@@ -74,6 +77,8 @@ Senior Full Stack Engineer with 8+ years building production applications servin
 - Architected end-to-end 3D asset pipeline using Python, FastAPI, and AWS (S3, Lambda, SQS), automating Blender processing and cloud storage for scalable AR virtual try-on
 - Scaled Python ETL pipelines to process 50,000 digital media assets with 95% automation, tripling company throughput and contributing directly to the acquisition by Snap Inc.
 - Added backend asset-processing controls to a CMS (PostgreSQL, REST) serving 50,000+ 3D assets and 1,000+ users
+- Automated retail vendor onboarding, cutting manual work by 95% for 20+ brand partners
+- Built and distributed an Electron and React app that automated asset processing, saving the art team an estimated 15 hours of manual work per week
 
 ### Genies | Los Angeles, CA
 
@@ -95,6 +100,15 @@ Senior Full Stack Engineer with 8+ years building production applications servin
 
 - Delivered interactive AR/VR experiences for high-profile clients, including National Geographic, building Unity applications with C#
 - Collaborated with Magic Leap engineering team to extend SDK capabilities for spatial audio features in Spotify application prototype using C++
+- Wrote Python automation scripts that moved assets between Maya, Nuke, and proprietary rendering systems across VFX departments, cutting manual file operations by 50%
+
+### Intel Corporation | Santa Clara, CA
+
+**Full Stack Developer** | February 2017 - January 2018
+
+- Led a team of 4 building the internal CMS (PHP, jQuery, Angular) for Intel True VR, managing 300+ VR/360 videos from live sports events, adopted for 2018 Winter Olympics coverage on NBC
+- Architected a full-stack VR content delivery system: database schema, REST API (Python, PHP), and Unity client logic (C#) for personalized content feeds
+- Built an automated transcoding pipeline (Python, FFmpeg) that processed 500+ VR videos for Facebook, YouTube, and the native app, cutting editor turnaround time by 95%
 
 ## EDUCATION
 
