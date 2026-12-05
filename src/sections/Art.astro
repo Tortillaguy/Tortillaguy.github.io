@@ -31,14 +31,14 @@ const rows = [
                 <Image
                   src={img(p.filename)}
                   alt={p.name}
-                  class="w-full h-[300px] md:h-[420px] object-cover group-hover:scale-[1.04] transition-transform duration-200 ease-in-out"
+                  class="w-full h-[300px] md:h-[420px] object-cover motion-safe:group-hover:scale-[1.04] transition-transform duration-200 ease-encore"
                   style={p.imageStyle}
                   widths={[390, 900, 1440]}
                   sizes={row.sizes[i]}
                 />
               </div>
               <div class="pt-3">
-                <span class="block font-grotesk font-bold text-encore-fg group-hover:text-encore-accent transition-colors duration-200 ease-in-out text-sm md:text-base uppercase">{p.name}</span>
+                <span class="block font-grotesk font-bold text-encore-fg group-hover:text-encore-accent transition-colors duration-200 ease-encore text-sm md:text-base uppercase">{p.name}</span>
               </div>
               <p class="font-inter text-encore-dim text-xs md:text-sm leading-snug m-0 pt-1.5">
                 {(p.tags ?? []).join(" · ")}

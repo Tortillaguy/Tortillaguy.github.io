@@ -32,7 +32,10 @@ import Header from "../components/Header.astro";
       </filter>
     </defs>
   </svg>
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-3 focus:left-3 focus:bg-encore-accent focus:text-encore-bg font-plex text-xs tracking-[2px] focus:px-4 focus:py-3">SKIP TO CONTENT</a>
   <Header />
-  <slot />
+  <main id="main">
+    <slot />
+  </main>
   <Footer />
 </body>

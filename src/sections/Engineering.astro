@@ -35,7 +35,7 @@ const vignette =
                 src={media}
                 alt=""
                 aria-hidden="true"
-                class="pointer-events-none absolute inset-0 w-full h-full md:left-[36.4%] md:right-auto md:w-[40%] object-cover brightness-[0.22] md:brightness-50 group-hover:brightness-[0.32] md:group-hover:brightness-[0.65] transition-[filter] duration-200 ease-in-out"
+                class="pointer-events-none absolute inset-0 w-full h-full md:left-[36.4%] md:right-auto md:w-[40%] object-cover brightness-[0.22] md:brightness-50 group-hover:brightness-[0.32] md:group-hover:brightness-[0.65] transition-[filter] duration-200 ease-encore"
                 style={`mask-image: ${vignette}; -webkit-mask-image: ${vignette};`}
                 widths={[390, 800]}
                 sizes="(min-width: 768px) 40vw, 100vw"
@@ -43,7 +43,7 @@ const vignette =
             )}
             <div class="relative">
               <div class="flex items-baseline justify-between md:block">
-                <h3 class="font-grotesk font-bold text-encore-fg text-base md:text-xl m-0 transition-colors duration-200 ease-in-out group-hover:text-encore-accent">{row.company}</h3>
+                <h3 class="font-grotesk font-bold text-encore-fg text-base md:text-xl m-0 transition-colors duration-200 ease-encore group-hover:text-encore-accent">{row.company}</h3>
                 <span class="md:hidden font-smono text-encore-accent text-xs">{row.years}</span>
               </div>
               <p class="font-smono text-encore-dim text-[10px] md:text-xs tracking-[1px] m-0 pt-2">{row.role}</p>
@@ -54,7 +54,7 @@ const vignette =
                 <span class="font-smono text-encore-dim text-xs tracking-[1px] pt-2">{row.tags.join(" / ")}</span>
               </div>
               {row.href && (
-                <span class="font-grotesk text-encore-accent text-2xl leading-none transition-transform duration-200 ease-in-out group-hover:translate-x-1.5" aria-hidden="true">&rarr;</span>
+                <span class="font-grotesk text-encore-accent text-2xl leading-none transition-transform duration-200 ease-encore motion-safe:group-hover:translate-x-1.5" aria-hidden="true">&rarr;</span>
               )}
             </div>
             <div class="relative md:hidden flex items-center justify-between pt-1">

@@ -1,5 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  future: {
+    hoverOnlyWhenSupported: true,
+  },
   content: ["./src/**/*.{astro,html,js,jsx,md,mdx,ts,tsx}"],
   theme: {
     extend: {
@@ -14,6 +17,9 @@ module.exports = {
           cyan: "#4FE3FF",
           magenta: "#FF4BD8",
         },
+      },
+      transitionTimingFunction: {
+        encore: "cubic-bezier(0.23, 1, 0.32, 1)",
       },
     },
     fontFamily: {

@@ -113,7 +113,7 @@ Adrian Cacho (also known as "Cacho") is an innovative creative technologist with
 ### Encore Design Tokens
 
 - Colors (Tailwind `encore.*`): bg `#0B0B0E`, surface `#121217`, line `#26262E`, fg `#F2F0E9`, dim `#8E8E98`, accent `#BFFF38`, cyan `#4FE3FF`, magenta `#FF4BD8`
-- Fonts: Anton (`font-display`), Space Grotesk (`font-grotesk`), Space Mono (`font-smono`), IBM Plex Mono (`font-plex`), Inter (`font-inter`)
+- Fonts: Anton (`font-display`), Space Grotesk (`font-grotesk`), Space Mono (`font-smono`), IBM Plex Mono (`font-plex`), Inter (`font-inter`). Self-hosted via Astro's Fonts API (`fonts` in `astro.config.mjs`, `<Font>` tags in `BaseHead.astro`, Tailwind families point at the `--font-*` variables); Anton is preloaded and every family gets a size-adjusted fallback, which removed the font-swap layout shifts. No Google Fonts `@import`
 - **Green discipline:** `encore.accent` appears ONLY on CTAs, section indexes, years/dates, links, and the hero's `& CODE.` line
 - **Chromatic fringe:** cyan/magenta text-shadow pairs (`.fringe-sm` ±1px, `.fringe` ±2px, `.fringe-md` ±3px, `.fringe-lg` ±4px in `global.css`) — offset scales with type size; applied to the hero lockup and all big Anton display type
 - No serif, no italic anywhere
@@ -160,7 +160,7 @@ Adrian Cacho (also known as "Cacho") is an innovative creative technologist with
 1. **Encore Design System**
    - Poster-style sections sharing one header anatomy (`SectionHeader.astro`)
    - Viewport-height hero: monumental ADRIAN CACHO lands exactly at the fold
-   - Hover language: images scale 1.04 and card titles lerp to accent green, 0.2s ease-in-out
+   - Hover language: images scale 1.04 and card titles lerp to accent green, 0.2s `ease-encore` (strong ease-out token in `tailwind.config.cjs`). Hover styles only apply on hover-capable fine pointers (`future.hoverOnlyWhenSupported`); scale/translate are `motion-safe:`
 
 2. **Case-Study System**
    - TWO independent registries, deliberately kept separate so art pieces never renumber the engineering crumbs: `src/data/caseStudies.ts` (jobs, `/work/*`, `BlogPost.astro`, `CASE STUDY — NN / NN`) and `src/data/artCaseStudies.ts` (art, `/art/*`, `ArtPost.astro`, `PIECE — NN / NN`). Each layout imports only its own registry, so prev/next never crosses between the two

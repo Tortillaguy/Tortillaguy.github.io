@@ -4,7 +4,16 @@
 
 @layer base {
   html {
-    @apply scroll-smooth bg-encore-bg;
+    @apply motion-safe:scroll-smooth bg-encore-bg antialiased;
+    scrollbar-color: theme(colors.encore.line) theme(colors.encore.bg);
+  }
+
+  ::selection {
+    @apply bg-encore-fg text-encore-bg;
+  }
+
+  :focus-visible {
+    @apply outline outline-2 outline-offset-4 outline-encore-accent;
   }
 
   body {
@@ -20,6 +29,7 @@
 
   #case-study p {
     @apply font-inter text-encore-fg text-base md:text-[18px] leading-[1.65] my-5;
+    text-wrap: pretty;
   }
 
   #case-study strong,
