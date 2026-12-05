@@ -2,14 +2,14 @@
 
 ## Senior Full Stack Engineer
 
-Venice, CA | + 1 (209) 628-6613 | agcacho22@gmail.com
+Venice, CA | +1 (209) 628-6613 | agcacho22@gmail.com
 LinkedIn - https://linkedin.com/in/agcacho
 Portfolio - https://cacho.dev
 Github - https://github.com/Tortillaguy
 
 ## Summary
 
-Senior Full Stack Engineer with 8+ years building production applications serving 100k+ users. Recent work centers on agentic AI: MCP servers, agent tool layers, and the evaluation systems that measure them. Led engineering teams delivering AI-powered platforms, 3D web experiences, and blockchain solutions. Optimizes web and 3D graphics performance--reduced web-app load time by 75% and build times from 30 minutes to under 10 minutes. Expert across modern frontend (React, TypeScript, Three.js), backend (Python, FastAPI, Node.js), and cloud infrastructure (AWS, Docker, CI/CD).
+Senior Full Stack Engineer with 8+ years building production applications serving 100k+ users. Recent work is agentic AI: MCP servers, agent tools, and the evals that measure them. Has led engineering teams on AI platforms, 3D web experiences, and Web3 products. Cut web-app load time by 75% and build times from 30 minutes to under 10. Works in React, TypeScript, and Three.js on the frontend, Python, FastAPI, and Node.js on the backend, and AWS, Docker, and CI/CD for infrastructure.
 
 ## Technical Skills
 
@@ -30,17 +30,16 @@ Senior Full Stack Engineer with 8+ years building production applications servin
 **Senior Full Stack Engineer** | April 2026 - August 2026
 
 - Built the agentic video editor UI for Rodeo, TwelveLabs' first application-layer product, using React, Next.js, Tailwind, and Storybook
-- Built backend agent tools and GraphQL API integrations powering server-side video export via FFmpeg
-- Built evaluation systems for both agentic surfaces, the video editor and the Rodeo chatbot, to measure agent quality across releases
-- Worked the full vertical of an agentic product: user-facing surface, agent tool layer, and evaluation harness
+- Built backend agent tools and GraphQL integrations for server-side video export with FFmpeg
+- Built evaluation systems for the video editor and the Rodeo chatbot to measure agent quality across releases
 
 ### First Resonance | Los Angeles, CA
 
 **AI Context Engineer** | December 2025 - April 2026
 
-- Joined as the company's first AI engineer, establishing the AI engineering practice from scratch
+- Joined as the company's first AI engineer and set up its AI engineering practice
 - Built an MCP server exposing manufacturing and supply-chain operations, used to help identify production bottlenecks
-- Built internal Claude Code infrastructure (skills, rules, automated tooling) enabling company-wide AI-assisted engineering
+- Built internal Claude Code infrastructure (skills, rules, automated tooling) that engineers across the company used for AI-assisted work
 - Built an LLM agent (Python, LangChain) for the company website, running on the same custom MCP server
 
 ### Napster Corporation | Remote (Los Angeles)
@@ -49,23 +48,23 @@ Senior Full Stack Engineer with 8+ years building production applications servin
 
 - Engineered WebGL instancing system rendering 10,000+ 3D objects at 60 FPS on mobile devices
 - Architected component library of 40+ React components with Storybook testing pipeline, reducing development time by 50% across 3 engineering teams
-- Optimized Three.js rendering using custom shaders and instanced geometry patterns, enabling smooth avatar navigation and touch controls in complex 3D environments on mobile browsers
+- Optimized Three.js rendering with custom shaders and instanced geometry so avatar navigation and touch controls stay smooth in complex 3D scenes on mobile browsers
 
 ### Looking Glass Factory | Remote (Los Angeles)
 
 **Senior Full Stack Developer** | May 2023 - March 2025
 
 - Scaled content management platform to serve 100,000+ digital assets using GraphQL, tRPC, and Next.js, reducing page load times by 70% through optimized PostgreSQL queries
-- Engineered RAG-powered AI assistants using Python, LangChain, and GPT-4, delivering immersive experiences for enterprise clients, including Accenture and Marriott
-- Architected and launched the company's first subscription service, integrating Stripe and Shopify APIs to secure 100+ paying subscribers at launch
-- Spearheaded Gen AI text-to-3D hologram service using Python, Docker, FastAPI, and Modal, delivering months ahead of schedule
+- Built RAG-powered AI assistants (Python, LangChain, GPT-4) for enterprise clients including Accenture and Marriott
+- Architected and launched the company's first subscription service, built on Stripe and Shopify, reaching 100+ paying subscribers at launch
+- Spearheaded a Gen AI text-to-3D hologram service (Python, Docker, FastAPI, Modal), delivered months ahead of schedule
 
 ### Parcel | Remote (Los Angeles)
 
 **Senior Full Stack Developer** | March 2022 - January 2023
 
 - Integrated Web3 libraries (ethers.js) and multi-wallet support (MetaMask, Coinbase, Magic) supporting 10k+ wallet connections
-- Designed and implemented checkout UI/UX workflows for cross-metaverse asset management and NFT transactions, supporting major platforms including Decentraland and The Sandbox
+- Designed and built checkout flows for cross-metaverse asset management and NFT transactions on Decentraland and The Sandbox
 - Automated CI/CD pipelines with GitHub Actions, cutting build and deployment times from 45 minutes to 15 minutes
 
 ### Vertebrae Inc. (acquired by Snap Inc.) | Remote (Los Angeles)
@@ -73,22 +72,22 @@ Senior Full Stack Engineer with 8+ years building production applications servin
 **Full Stack Developer** | August 2020 - March 2022
 
 - Architected end-to-end 3D asset pipeline using Python, FastAPI, and AWS (S3, Lambda, SQS), automating Blender processing and cloud storage for scalable AR virtual try-on
-- Scaled Python-based ETL pipelines to process 50,000 digital media assets with 95% automation, accelerating company throughput 3x and directly contributing to acquisition by Snap Inc.
-- Enhanced high-volume CMS (PostgreSQL, REST) supporting 50,000+ 3D assets and 1,000+ users by implementing backend controls for customizable asset processing
+- Scaled Python ETL pipelines to process 50,000 digital media assets with 95% automation, tripling company throughput and contributing directly to the acquisition by Snap Inc.
+- Added backend asset-processing controls to a CMS (PostgreSQL, REST) serving 50,000+ 3D assets and 1,000+ users
 
 ### Genies | Los Angeles, CA
 
 **Senior Unity Developer** | January 2020 - August 2020
 
-- Developed Python microservices for 3D asset pipelines, reducing artist integration time from weeks to under 30 minutes and enabling in-app DLC using Unity Asset Bundles
+- Developed Python microservices for 3D asset pipelines, cutting artist integration time from weeks to under 30 minutes and enabling in-app DLC using Unity Asset Bundles
 - Led technical planning and design for key product features, including a 3D avatar customization system, an e-commerce cosmetic shop, and cross-platform sharing
 
 ### PortalsXR | Los Angeles, CA
 
 **Lead Unity Developer** | January 2019 - January 2020
 
-- Led a cross-functional team of 6 to successfully launch 6 mobile applications to the app store for high-traffic live events
-- Provided on-site production support for high-traffic events, including Coachella, ensuring 100% uptime for localized, time-coded AR experiences
+- Led a cross-functional team of 6 that launched 6 mobile apps to the app stores for high-traffic live events
+- Provided on-site production support at high-traffic events including Coachella, with 100% uptime for localized, time-coded AR experiences
 
 ### Moving Picture Company | Los Angeles, CA
 
