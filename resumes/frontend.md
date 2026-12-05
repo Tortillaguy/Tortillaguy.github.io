@@ -102,7 +102,7 @@ Senior Frontend Developer with 8+ years building web applications, 3D experience
 
 - Built interactive AR "magic mirror" apps for retail and brand activations with Unity and Kinect
 - Built the See's Candies holiday mirror at San Francisco International Airport (SFO) Terminal 3, which turned shoppers into snowmen that copied their movements and took photos for sharing
-- Built a similar magic mirror activation for Anheuser-Busch
+- Built a virtual fitting room for Bud Light with the same mirror setup
 
 ## EDUCATION
 

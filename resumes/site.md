@@ -113,7 +113,7 @@ Senior Full Stack Engineer with 8+ years building production applications servin
 **Creative Technologist** | 2016 - 2017
 
 - Built the See's Candies holiday mirror at San Francisco International Airport (SFO) Terminal 3, which turned shoppers into snowmen that copied their movements and took photos for sharing
-- Built AR magic mirror apps (Unity, Kinect) for retail and brand activations, including one for Anheuser-Busch
+- Built AR magic mirror apps (Unity, Kinect) for retail and brand activations, including a virtual fitting room for Bud Light
 
 ## EDUCATION
 
