@@ -77,7 +77,6 @@ Senior Full Stack Engineer with 8+ years building production applications servin
 - Architected end-to-end 3D asset pipeline using Python, FastAPI, and AWS (S3, Lambda, SQS), automating Blender processing and cloud storage for scalable AR virtual try-on
 - Scaled Python ETL pipelines to process 50,000 digital media assets with 95% automation, tripling company throughput and contributing directly to the acquisition by Snap Inc.
 - Added backend asset-processing controls to a CMS (PostgreSQL, REST) serving 50,000+ 3D assets and 1,000+ users
-- Automated retail vendor onboarding, cutting manual work by 95% for 20+ brand partners
 - Built and distributed an Electron and React app that automated asset processing, saving the art team an estimated 15 hours of manual work per week
 
 ### Genies | Los Angeles, CA
@@ -100,7 +99,6 @@ Senior Full Stack Engineer with 8+ years building production applications servin
 
 - Delivered interactive AR/VR experiences for high-profile clients, including National Geographic, building Unity applications with C#
 - Collaborated with Magic Leap engineering team to extend SDK capabilities for spatial audio features in Spotify application prototype using C++
-- Wrote Python automation scripts that moved assets between Maya, Nuke, and proprietary rendering systems across VFX departments, cutting manual file operations by 50%
 
 ### Intel Corporation | Santa Clara, CA
 
@@ -109,6 +107,13 @@ Senior Full Stack Engineer with 8+ years building production applications servin
 - Led a team of 4 building the internal CMS (PHP, jQuery, Angular) for Intel True VR, managing 300+ VR/360 videos from live sports events, adopted for 2018 Winter Olympics coverage on NBC
 - Architected a full-stack VR content delivery system: database schema, REST API (Python, PHP), and Unity client logic (C#) for personalized content feeds
 - Built an automated transcoding pipeline (Python, FFmpeg) that processed 500+ VR videos for Facebook, YouTube, and the native app, cutting editor turnaround time by 95%
+
+### Float Hybrid | San Francisco, CA
+
+**Creative Technologist** | 2016 - 2017
+
+- Built the See's Candies holiday mirror at San Francisco International Airport (SFO) Terminal 3, which turned shoppers into snowmen that copied their movements and took photos for sharing
+- Built AR magic mirror apps (Unity, Kinect) for retail and brand activations, including one for Anheuser-Busch
 
 ## EDUCATION
 

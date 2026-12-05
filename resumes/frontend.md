@@ -96,6 +96,14 @@ Senior Frontend Developer with 8+ years building web applications, 3D experience
 - Designed UX, UI, and user stories for VR applications across Android, iOS, and Windows platforms
 - Connected the frontend to AWS services that automated media archiving and delivery
 
+### Float Hybrid | San Francisco, CA
+
+**Creative Technologist** | 2016 - 2017
+
+- Built interactive AR "magic mirror" apps for retail and brand activations with Unity and Kinect
+- Built the See's Candies holiday mirror at San Francisco International Airport (SFO) Terminal 3, which turned shoppers into snowmen that copied their movements and took photos for sharing
+- Built a similar magic mirror activation for Anheuser-Busch
+
 ## EDUCATION
 
 **Polkadot Blockchain Academy - Bali** | September 2025
