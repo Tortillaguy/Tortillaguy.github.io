@@ -23,9 +23,6 @@
 
 @layer components {
   /* Encore case-study prose (markdown rendered into #case-study) */
-  #case-study {
-    counter-reset: cs-section;
-  }
 
   #case-study p {
     @apply font-inter text-encore-fg text-base md:text-[18px] leading-[1.65] my-5;
@@ -42,16 +39,10 @@
   }
 
   #case-study h2 {
-    counter-increment: cs-section;
     @apply font-display font-normal text-encore-fg text-[26px] md:text-[38px] leading-tight border-t border-encore-line mt-12 md:mt-14 pt-[18px] md:pt-6 mb-5;
     text-shadow: -1px 0 rgba(79, 227, 255, 0.5), 1px 0 rgba(255, 75, 216, 0.5);
   }
 
-  #case-study h2::before {
-    content: counter(cs-section, decimal-leading-zero);
-    @apply block font-smono text-encore-accent text-xs md:text-sm tracking-[1px] mb-2 md:mb-3;
-    text-shadow: none;
-  }
 
   #case-study h3 {
     @apply font-smono font-normal text-encore-fg text-[13px] tracking-[3px] uppercase mt-10 mb-4;
