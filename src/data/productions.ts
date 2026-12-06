@@ -9,8 +9,8 @@ const productions: Project[] = [
     role: "VJ",
     year: "2024 — 2026",
     featured: true,
-    images: ["proper_wall_2026_flores.jpg", "proper_wall_2026_crossley.jpg", "proper_wall_2025_massane.jpg"],
-    credits: "Photos: Miguel Flores / FNGRS CRSSD · Jesse Crossley / ListenSD · Six Degrees Creative",
+    images: ["proper_wall_2026_flores.jpg", "proper_wall_2026_crossley.jpg", "proper_wall_2026_booth.jpg"],
+    credits: "Photos: Miguel Flores / FNGRS CRSSD · Jesse Crossley / ListenSD",
   },
   {
     name: "Proper NYE 2025",
