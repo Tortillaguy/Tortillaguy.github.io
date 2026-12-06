@@ -10,7 +10,7 @@ const images = import.meta.glob<{ default: ImageMetadata }>(
 const img = (filename: string) => images[`../assets/${filename}`]?.default;
 
 const featured = productions.find((p) => p.featured);
-const cards = ["Disguise Training", "Seismic Events", "SD Renegade"]
+const cards = ["Proper NYE 2025", "Disguise Training", "Seismic Events", "SD Renegade"]
   .map((n) => productions.find((p) => p.name === n))
   .filter(Boolean);
 ---
@@ -60,7 +60,7 @@ const cards = ["Disguise Training", "Seismic Events", "SD Renegade"]
     )
   }
 
-  <div class="grid md:grid-cols-3 gap-5 pt-8">
+  <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 pt-8">
     {
       cards.map((p) => (
         <a href={p.link} target="_blank" rel="noopener noreferrer" class="block group">
@@ -79,7 +79,7 @@ const cards = ["Disguise Training", "Seismic Events", "SD Renegade"]
             <span class="font-smono text-encore-accent text-xs">{p.year}</span>
           </div>
           <p class="font-smono text-encore-dim text-[10px] tracking-[1px] uppercase m-0 pt-1">
-            {p.role}
+            {p.role?.split(" — ")[0]}
           </p>
         </a>
       ))
