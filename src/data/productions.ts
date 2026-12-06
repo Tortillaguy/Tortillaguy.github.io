@@ -7,7 +7,7 @@ const productions: Project[] = [
     filename: "proper_wall_2026_flores.jpg",
     link: "https://www.laweekly.com/photos-and-recap-proper-2026-does-new-years-right/",
     role: "VJ",
-    year: "2024 — 2026",
+    year: "2026",
     featured: true,
     images: ["proper_wall_2026_flores.jpg", "proper_wall_2026_crossley.jpg", "proper_wall_2026_booth.jpg"],
     credits: "Photos: Miguel Flores / FNGRS CRSSD · Jesse Crossley / ListenSD",
