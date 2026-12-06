@@ -18,6 +18,7 @@ const engineering: EngRow[] = [
   { company: "GENIES", role: "SENIOR UNITY DEVELOPER — AVATAR APP + 3D ASSET PIPELINE", years: "2020", tags: ["UNITY", "PYTHON", "MOBILE"], href: "/work/genies", image: "genies-band.webp" },
   { company: "MPC × MAGIC LEAP", role: "VR ENGINEER — SPOTIFY FOR MAGIC LEAP; AR/VR FOR NATIONAL GEOGRAPHIC", years: "2018 — 2019", tags: ["C++", "MAGIC LEAP SDK"], href: "/work/mpc", image: "magicleap-band.webp" },
   { company: "INTEL TRUE VR", role: "FULL-STACK ENGINEER — VR SPORTS, ADOPTED FOR NBC'S 2018 OLYMPICS", years: "2017 — 2018", tags: ["UNITY", "FFMPEG", "VR"], href: "/work/intel", image: "intel-band.webp" },
+  { company: "FLOAT HYBRID", role: "CREATIVE TECHNOLOGIST — KINECT MAGIC MIRRORS FOR BUD LIGHT + SEE'S CANDIES", years: "2016 — 2017", tags: ["UNITY", "KINECT", "C#"], href: "/work/float-hybrid", image: "float-band.webp" },
   { company: "COACHELLA AR", role: "LEAD SOFTWARE ENGINEER — PORTALSXR, TEAM OF 6; COACHELLA + MUSIC MIDTOWN", years: "2019", tags: ["UNITY", "AR", "MOBILE"], href: "/work/coachella", image: "coachella-band.webp" },
 ];
 

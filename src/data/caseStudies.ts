@@ -291,6 +291,23 @@ const caseStudies: CaseStudy[] = [
     ],
     outcomeStack: "UNITY · C# · PYTHON · FFMPEG · AWS · PHP · ANGULAR",
   },
+  {
+    slug: "float-hybrid",
+    title: "MAGIC MIRRORS FOR BRANDS",
+    subtitle: "FLOAT HYBRID — BUD LIGHT & SEE'S CANDIES",
+    shortTitle: "FLOAT HYBRID",
+    role: "CREATIVE TECHNOLOGIST",
+    timeline: "2016 — 2017",
+    stack: ["UNITY", "KINECT", "C#"],
+    heroVideo: "ILkK4lMU1dc",
+    heroCaption: "BUD LIGHT VIRTUAL FITTING ROOM — FLOAT HYBRID",
+    outcomes: [
+      "Built Kinect-driven magic mirror apps in Unity for retail and brand activations",
+      "Bud Light: a seven-by-seven-foot virtual fitting room at Party Conventions in Los Angeles, Atlanta and New York, with photo sharing",
+      "See's Candies: a holiday mirror at SFO Terminal 3 that turned travelers into snowmen that copied their moves",
+    ],
+    outcomeStack: "UNITY · C# · KINECT",
+  },
 ];
 
 export default caseStudies;
