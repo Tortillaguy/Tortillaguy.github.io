@@ -13,4 +13,8 @@ export interface Project {
   featured?: boolean;
   /** Multi-image feature (e.g. vertical triptych); overrides filename in featured cards */
   images?: string[];
+  /** Photo credits shown under a featured entry */
+  credits?: string;
+  /** Heading for a featured entry */
+  title?: string;
 }
