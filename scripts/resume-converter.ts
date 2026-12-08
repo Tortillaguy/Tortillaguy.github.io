@@ -854,7 +854,7 @@ class ResumePdfGenerator {
     // Skills
     if (data.skills && Object.keys(data.skills).length > 0) {
       this.drawSectionHeader("Technical Skills");
-      const skillsIndent = 18;
+      const skillsIndent = 0; // flush left with the section header (Adrian, 2026-12-08)
 
       for (const [category, skills] of Object.entries(data.skills)) {
         this.checkNewPage(this.lineHeight); // Check for new page per category
@@ -878,6 +878,11 @@ class ResumePdfGenerator {
           this.regularFont,
           9
         );
+
+        if (skillsLines.length > 1) {
+          // build_cv_md.py fails on this: each skills category must fit on one line
+          console.error(`SKILLS_WRAP: "${category}" wraps to ${skillsLines.length} lines`);
+        }
 
         // Draw skills lines (advance once per line, so wrapped values never
         // overlap the next category label)
@@ -957,9 +962,9 @@ class ResumePdfGenerator {
               9,
               this.regularFont
             );
-            this.yPosition -= this.lineHeight - 2;
+            this.yPosition -= this.lineHeight - 0.5;
           }
-          this.yPosition -= 3; // Add space after each bullet point
+          this.yPosition -= 5; // Add space after each bullet point
         }
         this.yPosition -= 4;
       }
