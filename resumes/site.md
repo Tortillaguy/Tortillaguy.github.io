@@ -27,7 +27,7 @@ Senior Full Stack Engineer with 8+ years building production applications servin
 
 ### TwelveLabs | Remote (Los Angeles)
 
-**Senior Full Stack Engineer** | April 2026 - August 2026
+**Staff Full Stack Engineer** | April 2026 - August 2026
 
 - Built the agentic video editor UI for Rodeo, TwelveLabs' first application-layer product, using React, Next.js, Tailwind, and Storybook
 - Built backend agent tools and GraphQL integrations for server-side video export with FFmpeg
@@ -36,7 +36,7 @@ Senior Full Stack Engineer with 8+ years building production applications servin
 
 ### First Resonance | Los Angeles, CA
 
-**AI Context Engineer** | December 2025 - April 2026
+**Staff AI Engineer** | December 2025 - April 2026
 
 - Joined as the company's first AI engineer and set up its AI engineering practice
 - Built an MCP server exposing manufacturing and supply-chain operations, used to help identify production bottlenecks
