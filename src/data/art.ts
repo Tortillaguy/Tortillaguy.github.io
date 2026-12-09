@@ -24,25 +24,25 @@ const art: Project[] = [
   },
   {
     name: "Letting Go",
-    filename: "hand_pyro.webp",
+    filename: "hand_pyro.jpg",
     link: "/art/letting-go",
     tags: ["Octane", "Blender", "EmberGen"],
   },
   {
     name: "Pyro Demo",
-    filename: "sword_pyro.webp",
+    filename: "sword_pyro.jpg",
     link: "/art/pyro-demo",
     tags: ["Octane", "Cinema4D", "EmberGen"],
   },
   {
     name: "Hardstyle Visuals",
-    filename: "hardstyle.webp",
+    filename: "hardstyle.jpg",
     link: "/art/hardstyle-visuals",
     tags: ["Notch"],
   },
   {
     name: "Oblivion",
-    filename: "oblivionV2.webp",
+    filename: "oblivion_v2_hd.webp",
     link: "/art/oblivion-v2",
     tags: ["Notch", "Daz3D"],
   },
@@ -60,7 +60,7 @@ const art: Project[] = [
   },
   {
     name: "Light It Up",
-    filename: "light_it_up.jpg",
+    filename: "light_it_up_hd.webp",
     link: "/art/light-it-up",
     tags: ["Embergen", "Cinema4D", "Photoshop", "Octane"],
   },

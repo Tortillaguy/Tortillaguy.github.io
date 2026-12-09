@@ -2,6 +2,7 @@
 import SectionHeader from "../components/SectionHeader.astro";
 import { Image } from "astro:assets";
 import art from "../data/art";
+import artCaseStudies from "../data/artCaseStudies";
 
 const images = import.meta.glob<{ default: ImageMetadata }>(
   "../assets/*.{webp,jpg,jpeg,png}",
@@ -11,6 +12,8 @@ const img = (filename: string) => images[`../assets/${filename}`]?.default;
 
 // By slug, not name: names are copy and two pieces are both called "Oblivion".
 const pick = (slug: string) => art.find((p) => p.link === `/art/${slug}`);
+// Mosaic cards open the piece on Instagram; the case studies stay reachable by URL and prev/next.
+const outbound = (link: string) => artCaseStudies.find((c) => `/art/${c.slug}` === link)?.releaseUrl ?? link;
 const rows = [
   { pieces: [pick("letting-go"), pick("pyro-demo")], cols: "md:grid-cols-[2fr_1fr]", sizes: ["(min-width: 768px) 66vw, 100vw", "(min-width: 768px) 33vw, 100vw"] },
   { pieces: [pick("hardstyle-visuals"), pick("oblivion-v2")], cols: "md:grid-cols-[1fr_2fr]", sizes: ["(min-width: 768px) 33vw, 100vw", "(min-width: 768px) 66vw, 100vw"] },
@@ -26,7 +29,7 @@ const rows = [
       rows.map((row) => (
         <div class={`grid grid-cols-1 gap-8 md:gap-5 ${row.cols}`}>
           {row.pieces.filter(Boolean).map((p, i) => (
-            <a href={p.link} class="block group">
+            <a href={outbound(p.link)} target="_blank" rel="noopener noreferrer" class="block group">
               <div class="overflow-hidden border border-encore-line">
                 <Image
                   src={img(p.filename)}
