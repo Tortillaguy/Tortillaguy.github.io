@@ -174,7 +174,7 @@ Adrian Cacho (also known as "Cacho") is an innovative creative technologist with
    - All data-driven from `src/data/`
 
 4. **Performance**
-   - No framework/bundled JS on the homepage (only the inline hero-reel script); no 3D background
+   - No framework (React) JS on the homepage: only the inline hero-reel script, `shaderFringe.ts` and Astro's ClientRouter; no 3D background
    - `astro:assets` responsive images with explicit `widths` AND `sizes` everywhere (missing `sizes` defeats srcset — this was a real shipped bug, keep it)
    - Sitemap generated; dev server serves unoptimized images — judge performance from `pnpm build && pnpm preview`, never dev
 
@@ -183,7 +183,7 @@ Adrian Cacho (also known as "Cacho") is an innovative creative technologist with
 ## Site Sections
 
 ### Hero
-Full-bleed autoplay sizzle reel (muted/looped/playsinline; AV1-only: `public/assets/corpo-sizzle3-wide.av1.mp4` + `corpo-sizzle2-portrait.av1.mp4`, the ~65s "CorpoSizzle" reel shipped Dec 2026, edited as two Resolve exports: `CorpoSizzleDesktop3` (1920×1080) and `CorpoSizzleMobile2` (a native 1080×1920 vertical edit, ~59s, scaled to 720×1280 with no crop), reframed against the overlay PNGs in `M:\Video\Sizzle\guides` that mark what the hero crops and where the type sits. The file numbers track the export they came from, so the wide and portrait numbers can differ. The previous `sizzle2-*.av1.mp4` encodes are kept in `public/assets/` on purpose) layered over the festival photo, which stays underneath as the LCP paint and the fallback for browsers without AV1 decode (Safari needs A17/M3+ hardware — those users get the photo), blocked autoplay (iOS Low Power Mode), and `prefers-reduced-motion`. A small inline script in `Hero.astro` — the homepage's only client JS — gates on `canPlayType` AV1 support, picks the crop at the `sm` breakpoint (≤639px = portrait), swaps live on breakpoint change, skips the download entirely under `prefers-reduced-motion` or Data Saver, crossfades the video in over the photo on first `playing`, and pauses it offscreen via IntersectionObserver; scrim; a `h-11 md:h-16` spacer where the `VENICE, CA` meta used to sit (it is load-bearing — the hero is `flex flex-col justify-between`, so removing the child outright snaps the lockup to the top of the viewport); the `LIGHT, / MOTION, / & CODE.` lockup (fringe on LIGHT, and MOTION,; green & CODE.); monumental ADRIAN CACHO at the fold. Creative-first positioning: visuals lead, engineering is the depth. Reel edit masters (`sizzle*.mov`) and retired H.264 encodes are gitignored in the repo root — re-encode via ffmpeg libsvtav1 (`-an`, `+faststart`, yuv420p; ~1.7 Mbps wide / 800 kbps portrait at 720×1280). The Windows ffmpeg at `C:\ffmpeg` lacks libsvtav1; two-pass `libaom-av1 -cpu-used 4 -row-mt 1` at the same bitrates works (~10–15 min per reel). Map only the video stream (`-map 0:v:0 -dn -write_tmcd 0`) or the Resolve `.mov` timecode track rides along. For quick local previews of a new cut, `av1_nvenc -preset p7 -tune hq -multipass fullres -b:v 1700k` encodes in seconds; ship the libaom encode. When replacing the reel, use new filenames (GitHub Pages caches at `max-age=600` with no immutable control).
+Full-bleed autoplay sizzle reel (muted/looped/playsinline; AV1-only: `public/assets/corpo-sizzle3-wide.av1.mp4` + `corpo-sizzle2-portrait.av1.mp4`, the ~65s "CorpoSizzle" reel shipped Dec 2026, edited as two Resolve exports: `CorpoSizzleDesktop3` (1920×1080) and `CorpoSizzleMobile2` (a native 1080×1920 vertical edit, ~59s, scaled to 720×1280 with no crop), reframed against the overlay PNGs in `M:\Video\Sizzle\guides` that mark what the hero crops and where the type sits. The file numbers track the export they came from, so the wide and portrait numbers can differ. The previous `sizzle2-*.av1.mp4` encodes are kept in `public/assets/` on purpose) layered over the festival photo, which stays underneath as the LCP paint and the fallback for browsers without AV1 decode (Safari needs A17/M3+ hardware — those users get the photo), blocked autoplay (iOS Low Power Mode), and `prefers-reduced-motion`. A small inline script in `Hero.astro` gates on `canPlayType` AV1 support, picks the crop at the `sm` breakpoint (≤639px = portrait), swaps live on breakpoint change, skips the download entirely under `prefers-reduced-motion` or Data Saver, crossfades the video in over the photo on first `playing`, and pauses it offscreen via IntersectionObserver; scrim; a `h-11 md:h-16` spacer where the `VENICE, CA` meta used to sit (it is load-bearing — the hero is `flex flex-col justify-between`, so removing the child outright snaps the lockup to the top of the viewport); the `LIGHT, / MOTION, / & CODE.` lockup (fringe on LIGHT, and MOTION,; green & CODE.); monumental ADRIAN CACHO at the fold. Creative-first positioning: visuals lead, engineering is the depth. Reel edit masters (`sizzle*.mov`) and retired H.264 encodes are gitignored in the repo root — re-encode via ffmpeg libsvtav1 (`-an`, `+faststart`, yuv420p; ~1.7 Mbps wide / 800 kbps portrait at 720×1280). The Windows ffmpeg at `C:\ffmpeg` lacks libsvtav1; two-pass `libaom-av1 -cpu-used 4 -row-mt 1` at the same bitrates works (~10–15 min per reel). Map only the video stream (`-map 0:v:0 -dn -write_tmcd 0`) or the Resolve `.mov` timecode track rides along. For quick local previews of a new cut, `av1_nvenc -preset p7 -tune hq -multipass fullres -b:v 1700k` encodes in seconds; ship the libaom encode. When replacing the reel, use new filenames (GitHub Pages caches at `max-age=600` with no immutable control).
 
 ### 03 PRODUCTIONS
 Featured Proper NYE '25 triptych (three vertical photos) + Disguise VP Accelerator / Seismic / SD Renegade cards. Captions below images, never overlaid; green years.
@@ -201,7 +201,7 @@ Iceland portrait (top-anchored crop) beside Adrian's own bio (three paragraphs, 
 No blurb: the green `HELLO@CACHO.DEV →` CTA sits right-aligned in the section-header row (SectionHeader takes an optional right-side slot; on mobile it wraps below the title, full width), then socials (Instagram/LinkedIn/Resume), two-item mono footer (stacked on mobile).
 
 ### /work/* Case Studies
-Fourteen markdown write-ups in the Encore case-study template (see Case-Study System above). Adding one = add the md file AND a registry entry in `caseStudies.ts` — unregistered slugs render without hero/crumb/nav.
+Markdown write-ups in the Encore case-study template (see Case-Study System above). Adding one = add the md file AND a registry entry in `caseStudies.ts` — unregistered slugs render without hero/crumb/nav.
 
 ### /art/* Case Studies
 Twelve markdown write-ups in the Encore art template, one per `art.ts` piece. Adding one = add `src/pages/art/<slug>.md` (layout `../../layouts/ArtPost.astro`) AND an `artCaseStudies.ts` entry AND point the matching `art.ts` `link` at `/art/<slug>`. Bodies carry `<!-- TODO(adrian): ... -->` placeholders wherever a statement of personal intent belongs — they were written from the image, the toolchain, and the release target only, so intent was deliberately left for Adrian rather than invented.
@@ -250,7 +250,7 @@ pnpm astro
 
 4. **Claude Updates**
    - Update this CLAUDE.md accordingly when making notable changes to the codebase
-   - Make minimal comments (if any) when making code changes
+   - Match the surrounding code's comment density, naming and idiom
 
 ---
 
@@ -261,7 +261,7 @@ Adrian's portfolio reflects his unique position at the intersection of technolog
 1. **Light as Material** - chromatic fringe, photographic light, and one acid-green accent doing signal work — effects speak, copy stays straight
 2. **Monumental Restraint** - huge Anton type contained within margins; darkness and scale without generic brutalism
 3. **Creative-First, Engineering as Depth** - visuals convert event/brand clients; the engineering section is the proof that closes
-4. **Performance** - static generation, zero homepage JS, responsive images
+4. **Performance** - static generation, no framework JS on the homepage, responsive images
 
 ---
 
@@ -286,27 +286,12 @@ Augmented Reality, Virtual Reality, Web3, CI/CD, DevOps, LookDev, Art Pipelines,
 
 ### When working with this codebase:
 
-1. **Respect the Creative Vision**
-   - This is a personal portfolio showcasing Adrian's artistic and technical work
-   - Maintain the visual aesthetic and animation style
-   - Preserve the balance between technical professionalism and creative expression
-
-2. **Technology Choices**
-   - Astro static generation; no client JS on the homepage
+1. **Technology Choices**
+   - Astro static generation; no framework (React) JS on the homepage
    - Tailwind with `encore.*` tokens — never hardcode colors that have a token
    - `astro:assets` for all content images (always set `widths` AND `sizes`)
 
-3. **Content Updates**
-   - Projects are data-driven from TypeScript files
-   - Easy to add new work by updating data files
-   - MDX pages allow for rich, detailed project case studies
-
-4. **Performance Considerations**
-   - Static site generation is critical for fast load times
-   - Images should be optimized before adding
-   - Minimize JavaScript bundle size where possible
-
-5. **Deployment**
+2. **Deployment**
    - GitHub Pages via the "Github Pages Astro CI" workflow — every push to `main` deploys cacho.dev (~1 min)
    - There is no staging: merging to main IS shipping
 
@@ -329,10 +314,3 @@ Augmented Reality, Virtual Reality, Web3, CI/CD, DevOps, LookDev, Art Pipelines,
 - The tailored variants in `resumes/` (`3D.md`, `frontend.md`, `full-stack.md`) are still stale - no TwelveLabs or First Resonance. Note `full-stack.md` also carries a wrong title line ("Senior Unity Developer | 3D Graphics Engineer")
 - `public/assets/Experience.pdf` is a LinkedIn profile export, not generated by the converter
 - The Aug 2026 dependency refresh deleted all orphaned pre-Encore code (React/Three/Svelte components, Skills/Projects sections, DaisyUI). `About.astro` is live (mounted as section 04). Homepage client JS remains: hero-reel inline script + Astro's ClientRouter/prefetch
-- TwelveLabs and First Resonance are fully registered (caseStudies.ts entries 01/02 of 10, engineering rows, clean md) - when adding future case studies, follow the same two-file workflow
-
----
-
-**Last Updated:** July 2026
-**Maintained by:** Adrian Cacho
-**AI Assistant:** Feel free to help with code improvements, new features, content updates, or technical documentation. Always maintain the creative and professional tone that reflects Adrian's dual identity as both artist and engineer.
