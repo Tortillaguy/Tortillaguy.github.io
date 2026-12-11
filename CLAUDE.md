@@ -301,7 +301,7 @@ Augmented Reality, Virtual Reality, Web3, CI/CD, DevOps, LookDev, Art Pipelines,
 - **Add a production/art piece:** `src/data/productions.ts` / `src/data/art.ts`
 - **Change colors/type:** `tailwind.config.cjs` tokens + `src/styles/global.css` utilities
 - **Change section layout:** the section file in `src/sections/`
-- **Host an unlisted file** (a Gumroad cover, an image an external service needs by URL): put it under `public/p/<random token>/`. GitHub Pages lists no directories and nothing links there, so only people with the URL find it. Never link these from the site. Existing: `p/jIchTrf7Bvto/synapse-grid-cover.png`, the Gumroad cover for the Synapse Grid VJ pack (Dec 2026)
+- **Host an unlisted file** (a Gumroad cover, an image an external service needs by URL): put it under `public/p/<random token>/`. GitHub Pages lists no directories and nothing links there, so only people with the URL find it. Never link these from the site. Existing, all Gumroad covers for the Synapse Grid VJ pack (Dec 2026), in `p/jIchTrf7Bvto/`: `synapse-grid-cover.png`, `synapse-grid-hap-cover.png`, `synapse-grid-4k-cover.png`
 - **Update the resume:** the live `public/assets/Resume.pdf` is built from `~/repos/ai-job-search/cv/main_cachodev_staff_software_engineer.html` (`uv run tools/build_cv_html.py <that file>` in ai-job-search) and copied in. Do NOT run `pnpm resume:site` — it overwrites the PDF with the older markdown-converter output
 
 ---
